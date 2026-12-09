@@ -91,7 +91,7 @@ public class Convai : ModuleRules
         // Target Platform Specific Settings
         if (Target.Platform == UnrealTargetPlatform.Win64)
         {
-            bUsePrecompiled = true;
+            bUsePrecompiled = false; // UE 5.9: no precompiled binaries available, build from source
         }
 
         if (Target.Platform == UnrealTargetPlatform.Android)

@@ -367,7 +367,7 @@ public:
 private:
 	UConvaiChatBotGetDetailsProxy* ConvaiGetDetails();
 
-	TScriptDelegate<FWeakObjectPtr> ConvaiChatBotGetDetailsDelegate;
+	FScriptDelegate ConvaiChatBotGetDetailsDelegate;
 
 	UFUNCTION()
 	void OnConvaiGetDetailsCompleted(FString ReceivedCharacterName, FString ReceivedVoiceType, FString ReceivedBackstory, FString ReceivedLanguageCode, bool HasReadyPlayerMeLink, FString ReceivedReadyPlayerMeLink, FString ReceivedAvatarImageLink);

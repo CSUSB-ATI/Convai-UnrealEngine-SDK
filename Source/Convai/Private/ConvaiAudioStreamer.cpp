@@ -906,7 +906,7 @@ void UConvaiAudioStreamer::PlayBufferedContent(float Duration)
         else
         {
             // Just set the used size without reallocating
-            TempAudioBuffer.SetNumUninitialized(BytesToPlay, false);
+            TempAudioBuffer.SetNumUninitialized(BytesToPlay, EAllowShrinking::No);
         }
         
         // Get the data from the ring buffer

@@ -953,7 +953,7 @@ bool UConvaiPlayerComponent::ConsumeStreamingBuffer(TArray<uint8>& Buffer)
 	if (Datalength <= 0)
 		return false;
 
-	Buffer.SetNumUninitialized(Datalength, false);
+	Buffer.SetNumUninitialized(Datalength, EAllowShrinking::No);
 	VoiceCaptureRingBuffer.Dequeue(Buffer.GetData(), Datalength);
 
 	return true;
