@@ -96,9 +96,9 @@ ExtensionGenerator::ExtensionGenerator(const FieldDescriptor* descriptor,
   variables_["number"] = StrCat(descriptor_->number());
 
   bool add_verify_fn =
-      // Only verify_ msgs.
+      // Only verify msgs.
       descriptor_->cpp_type() == FieldDescriptor::CPPTYPE_MESSAGE &&
-      // Options say to verify_.
+      // Options say to verify.
       ShouldVerify(descriptor_->message_type(), options_, scc_analyzer_) &&
       ShouldVerify(descriptor_->containing_type(), options_, scc_analyzer_);
 
